@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>LUMA Interview Auto-Scheduler Dashboard</title>
+    <link href="https://cdn.jsdelivr.net/npm/fullcalendar@6.1.8/index.global.min.css" rel="stylesheet">
+    <link href="styles.css" rel="stylesheet">
+</head>
+<body>
+    <header>
+        <h1>LUMA Interview Auto-Scheduler Dashboard</h1>
+    </header>
+
+    <nav>
+        <button id="scheduleNew">Schedule New Run</button>
+        <button id="importData">Import Data</button>
+        <button id="exportData">Export Data</button>
+        <select id="loadRunSelect">
+            <option value="">Load Previous Run</option>
+            <option value="run_20250907_113148">run_20250907_113148</option>
+        </select>
+        <button id="loadRun">Load Run</button>
+    </nav>
+
+    <main>
+        <section id="unassigned">
+            <h2>Unassigned Applicants</h2>
+            <div id="unassignedList"></div>
+        </section>
+
+        <section id="calendarSection">
+            <h2>Schedule Calendar by Recruiter</h2>
+            <select id="recruiterSelect">
+                <option value="">Select Recruiter</option>
+            </select>
+            <div id="calendar"></div>
+        </section>
+    </main>
+
+    <script src="https://cdn.jsdelivr.net/npm/fullcalendar@6.1.8/index.global.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/PapaParse/5.4.1/papaparse.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/moment.js/2.29.4/moment.min.js"></script>
+    <script src="script.js"></script>
+</body>
+</html>
